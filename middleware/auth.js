@@ -5,7 +5,7 @@ const { getAuth } = require("firebase-admin/auth");
 async function verificarFirebase(req, res, next) {
  console.log("olha")
     const header = req.headers.authorization;
-    console.log("HEADER:", header);
+    
 
 
     if (!header || !header.startsWith("Bearer ")) {
