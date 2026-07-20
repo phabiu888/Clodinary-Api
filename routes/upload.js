@@ -20,10 +20,7 @@ router.post(
     upload.single("image"),
     async (req, res) => {
 
-           console.log("===== NOVA REQUISIÇÃO =====");
-        console.log("aqui"+req.headers);
-        console.log(req.body);
-        console.log(req.file);
+    
 
 
         try {
