@@ -3,7 +3,7 @@ require ("../config/firebase")
 const { getAuth } = require("firebase-admin/auth");
 
 async function verificarFirebase(req, res, next) {
- console.log("olha")
+ //console.log("olha")
     const header = req.headers.authorization;
     
 
